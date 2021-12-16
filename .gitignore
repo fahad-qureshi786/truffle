@@ -2,7 +2,6 @@ lerna-debug.log
 packages/**/node_modules
 node_modules
 yarn-error.log
-.vscode
 .DS_Store
 
 # truffle
@@ -17,3 +16,4 @@ packages/debugger/.tmp
 
 # @truffle/contract
 packages/contract/dist
+config.bat
