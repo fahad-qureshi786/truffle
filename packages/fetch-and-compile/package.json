@@ -4,7 +4,7 @@
   "description": "Used to obtain external verified sources and compile them",
   "main": "dist/index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build"
   },
   "author": "Harry Altman <harry@trufflesuite.com>",
