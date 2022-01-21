@@ -24,7 +24,7 @@
     "directory": "packages/abi-utils"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "jest lib/**"
   },
