@@ -22,17 +22,17 @@
     "dist": "dist"
   },
   "scripts": {
-    "build": "yarn build:types && yarn build:dist && yarn build:docs",
-    "build:dist": "ttsc",
-    "build:docs": "typedoc",
-    "build:types": "ts-node -r ./bin/register -r tsconfig-paths/register --project tsconfig.codegen.json ./bin/codegen.js",
+    "build": "node init && yarn build:types && yarn build:dist && yarn build:docs",
+    "build:dist": "node init && ttsc",
+    "build:docs": "node init && typedoc",
+    "build:types": "node init && ts-node -r ./bin/register -r tsconfig-paths/register --project tsconfig.codegen.json ./bin/codegen.js",
     "clean": "rm -rf ./dist ./types/schema.d.ts",
     "madge": "madge ./src/index.ts",
     "prepare": "yarn build",
-    "start": "ts-node-dev -r tsconfig-paths/register ./bin/server",
-    "start:debug": "DEBUG=pouchdb:api ts-node-dev -r tsconfig-paths/register ./bin/server",
-    "start:drizzle": "ts-node-dev -r tsconfig-paths/register ./bin/server ./test/truffle-projects/drizzle-box",
-    "start:drizzle:debug": "DEBUG=pouchdb:api ts-node-dev -r tsconfig-paths/register ./bin/server ./test/truffle-projects/drizzle-box",
+    "start": "node init && ts-node-dev -r tsconfig-paths/register ./bin/server",
+    "start:debug": "node init && DEBUG=pouchdb:api ts-node-dev -r tsconfig-paths/register ./bin/server",
+    "start:drizzle": "node init && ts-node-dev -r tsconfig-paths/register ./bin/server ./test/truffle-projects/drizzle-box",
+    "start:drizzle:debug": "node init && DEBUG=pouchdb:api ts-node-dev -r tsconfig-paths/register ./bin/server ./test/truffle-projects/drizzle-box",
     "test": "jest --verbose --detectOpenHandles --forceExit"
   },
   "dependencies": {

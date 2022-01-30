@@ -15,7 +15,7 @@
   "version": "9.2.13",
   "main": "dist/debugger.js",
   "scripts": {
-    "build": "webpack --config webpack/webpack.config.js",
+    "build": "node init && webpack --config webpack/webpack.config.js",
     "docs": "esdoc",
     "prepare": "yarn build",
     "test": "mochapack --webpack-config webpack/webpack.config-test.js --recursive",
