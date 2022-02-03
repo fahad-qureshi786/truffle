@@ -1,6 +1,6 @@
 {
   "name": "@truffle/abi-utils",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "Utilities for working with ABIs",
   "keywords": [
     "ethereum",
@@ -24,7 +24,7 @@
     "directory": "packages/abi-utils"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "jest lib/**"
   },

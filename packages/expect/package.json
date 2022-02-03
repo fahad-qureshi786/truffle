@@ -15,10 +15,10 @@
   "version": "0.0.19",
   "main": "dist/src/index.js",
   "scripts": {
-    "build": "yarn build:dist",
+    "build": "node init && yarn build:dist",
     "clean": "rm -rf ./dist",
     "prepare": "yarn build",
-    "build:dist": "ttsc",
+    "build:dist": "node init && ttsc",
     "test:code": "mocha",
     "test:types": "tsd",
     "test": "yarn test:types && yarn test:code"

@@ -11,13 +11,13 @@
   "bugs": {
     "url": "https://github.com/trufflesuite/truffle/issues"
   },
-  "version": "0.5.10",
+  "version": "0.5.11",
   "main": "dist/index.js",
   "directories": {
     "lib": "lib"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prepare": "yarn build",
     "test": "mocha --exit -r ts-node/register test/**/*.test.ts",
     "watch": "tsc -w"
